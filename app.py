@@ -115,9 +115,7 @@ def crear_proyecto():
     descripcion = request.form.get("descripcion", "")
 
     try:
-
-       proyecto_service.crear_proyecto(nombre=nombre, descripcion=descripcion)
-
+        proyecto_service.crear_proyecto(nombre=nombre, descripcion=descripcion)
         flash("Proyecto creado correctamente en MySQL.", "success")
 
     except AppBaseError as error:
@@ -281,8 +279,7 @@ def cambiar_estado_tarea(tarea_id: int):
     nuevo_estado = request.form.get("nuevo_estado", "").strip()
 
     try:
-
-       tarea_service.cambiar_estado_tarea(tarea_id, nuevo_estado)
+        tarea_service.cambiar_estado_tarea(tarea_id, nuevo_estado)
 
         flash(f"Estado actualizado a '{nuevo_estado}'.", "success")
 
@@ -369,3 +366,4 @@ def manejar_error_sql(error):
 if __name__ == "__main__":
 
     app.run(debug=False)
+
