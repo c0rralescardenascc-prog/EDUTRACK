@@ -118,7 +118,7 @@ def crear_proyecto():
 
        proyecto_service.crear_proyecto(nombre=nombre, descripcion=descripcion)
 
-        flash("Proyecto creado correctamente en MySQL.", "success")
+       flash("Proyecto creado correctamente en MySQL.", "success")
 
     except AppBaseError as error:
 
