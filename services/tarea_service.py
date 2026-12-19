@@ -309,3 +309,5 @@ class TareaService:
         eliminado = self.tarea_dao.eliminar(tarea_id)
 
         if not eliminado:
+
+            raise EntityNotFoundError(f"No se encontro la tarea con ID {tarea_id}.")
